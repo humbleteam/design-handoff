@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.16.0] - 2026-11-30
+
+- New SKILL.md edge case for browser chrome, an OS status bar or a device frame captured with the screen: left out of the token map and inventory, layout measured from the content edge.
+
 ## [1.15.0] - 2026-11-25
 
 - New FAQ answer on two screenshots of the same screen with different spacing: a same-condition disagreement is flagged as a conflict with both values named, never averaged or picked; a difference across declared conditions is a variant in the per-condition columns. Matches the section 2 rule in SKILL.md.
