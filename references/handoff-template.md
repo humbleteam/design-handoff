@@ -12,6 +12,7 @@ Read this when you are about to write a spec file. Copy the skeleton below, fill
 ## 1. Screen summary
 - Dimensions: <width> x <height> px (<breakpoint name>) <(estimated) if not measured directly>
   (one line per breakpoint when the spec covers more than one)
+  (the size of the page content, not of the image: when the capture includes browser chrome, an OS status bar or a device frame, measure inside it and name what was excluded on this line; mark the size `(estimated)` if the crop leaves the content edge unclear)
 - Purpose: <one sentence - what this screen does and for whom>
 - Sources: <N> image(s) / file(s)
 

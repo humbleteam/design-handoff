@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.17.0] - 2026-12-05
+
+- Section 1 of `references/handoff-template.md` now says the Dimensions line gives the size of the page content, not of the image: with browser chrome, an OS status bar or a device frame in the capture, measure inside it, name what was excluded, and mark the size `(estimated)` when the content edge is unclear. The 1.16.0 edge case in SKILL.md gains the matching sentence so the rule and the template agree.
+
 ## [1.16.0] - 2026-11-30
 
 - New SKILL.md edge case for browser chrome, an OS status bar or a device frame captured with the screen: left out of the token map and inventory, layout measured from the content edge.
