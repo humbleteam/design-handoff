@@ -179,8 +179,12 @@ A style guide documents a design system's tokens in general. A handoff spec docu
 
 **How many states should I document for a button?**
 Eight, every time - default, hover, focus, active, disabled, loading, empty, error. The count is fixed; what varies is how each row is answered. A state visible in the source gets a spec line, a state the artifact itself rules out gets `not applicable` with a one-clause reason, and everything else becomes a numbered open question. There is no fourth answer, and "this button probably has no loading state" is not one of the three: whether choosing a plan blocks on a request is a flow fact, and a static mockup does not carry it. A whole component can be skipped - a static badge with no interactive affordance gets no table at all - but a row inside a table never is, because a row nobody answered reads exactly like a state nobody needs.
+
 **What if two screenshots of the same screen show different spacing?**
 The spec says so; it does not average them or pick one. When two sources claim the same theme and the same breakpoint and disagree on a padding or a gap, section 2 flags it as a conflict and names both values, so the designer settles it. When the two sources sit under different declared conditions - 375 and 1440, or light and dark - the difference is not a conflict. It is a variant, and it goes into the per-condition columns of the token map as one row carrying both values.
+
+**Do I need to give it our design tokens?**
+No, but the token map reads differently without them. With a token set - a CSS file of custom properties, a JSON token file, or a plain description of the palette and scales - each observed value is matched to the nearest existing token within a small tolerance, and a value with no match becomes `NEW-TOKEN`, named in your system's own convention when one is visible. Without a token set, every row is `NEW-TOKEN (proposed)`: the spec drafts a full set from the screen and says plainly that none of it is confirmed against a real system. Either way the map keeps one row per role, so a card surface and a button label that both read `#FFFFFF` are two rows with two names, and with no token set to settle it, whether they should be one token is an open question rather than a merge.
 
 ## Related skills
 

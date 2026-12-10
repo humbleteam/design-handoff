@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.18.0] - 2026-12-10
+
+- New FAQ answer on whether the skill needs your design tokens: with a token set, values are matched within a small tolerance and unmatched ones become `NEW-TOKEN` in the system's naming; without one, every row is `NEW-TOKEN (proposed)` and the spec says none of it is confirmed. One row per role either way. Matches Step 3 and the no-token-set edge case in SKILL.md.
+- The 1.15.0 FAQ question on two screenshots with different spacing was missing its blank line, so it rendered inside the previous answer. Separated.
+
 ## [1.17.0] - 2026-12-05
 
 - Section 1 of `references/handoff-template.md` now says the Dimensions line gives the size of the page content, not of the image: with browser chrome, an OS status bar or a device frame in the capture, measure inside it, name what was excluded, and mark the size `(estimated)` when the content edge is unclear. The 1.16.0 edge case in SKILL.md gains the matching sentence so the rule and the template agree.
