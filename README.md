@@ -135,6 +135,39 @@ guess about whether the control can be clicked.
 
 The two blocking questions are the two that could not state a default, and the five non-blocking ones each write theirs out. That is the whole test - "When is an open question blocking?" in the [FAQ](#faq) states it, and section 8 of `SKILL.md` is the rule. Note that #1 and #3 land on the same tag: both are an unshown fill on a state that exists whatever the build does, and a spec that blocked on hover while waving the active state through would be sorting by which row it reached first. The Empty row is the other half of the test: a fixed-label button holds no content that can be absent, so the artifact answers that row and it never becomes a question at all.
 
+### When the disabled state arrives
+
+Same card, second source: `pricing-card-current.html`, the tier the user is already on. Its
+button is `<button class="cta" disabled>Current plan</button>`, the stylesheet sets the fill
+to `#E5E7EB` and the label to `#9CA3AF`, and under the button sits a 14px helper line, "You
+are on this plan", in `#6B7280` on the card surface. Excerpt of the rows that change:
+
+```markdown
+## 4. Component inventory
+### CTA button ("Choose plan" / "Current plan")
+| State | Visible in source? | Spec |
+|---|---|---|
+| Disabled | yes (pricing-card-current.html) | fill #E5E7EB, label #9CA3AF "Current plan", `disabled` attribute set |
+
+## 6. Accessibility annotations
+- Contrast pairs checked:
+  - #1F2937 on #FFFFFF = 14.68:1 - passes (WCAG 2.2 SC 1.4.3, needs 4.5:1 for normal text)
+  - #FFFFFF on #2563EB = 5.17:1 - passes (WCAG 2.2 SC 1.4.3, needs 4.5:1 for normal text)
+  - Disabled CTA label #9CA3AF on #E5E7EB = 2.05:1 - exempt - inactive component (SC 1.4.3 Incidental, SC 1.4.11)
+  - Helper line #6B7280 on #FFFFFF = 4.83:1 - passes (WCAG 2.2 SC 1.4.3, needs 4.5:1 for normal text)
+```
+
+The disabled row keeps its ratio and drops the verdict. 2.05:1 would fail as ordinary text,
+and a spec that reported it as a failure would get the label darkened until it passed, which
+erases the one signal that the button cannot be pressed. The exemption rests on the `disabled`
+attribute, not on the grey: the same colors on a button that still submits would be active,
+checked like any other row, and a screenshot alone that never says which is an open question
+rather than an exemption. The helper line is the boundary on the other side. It sits beside
+the inactive control but is not part of it, so it is ordinary text and gets a pass or fail
+like the body copy. The same source also answers open question #4 - an already-current plan
+is unselectable - so that question closes, and section 3 gains `NEW-TOKEN` rows for the three
+new colors, each in its own role.
+
 ## How it works
 
 - **The no-invention rule is the spine.** A value or state not visible in the source becomes a numbered open question.

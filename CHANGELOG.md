@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.19.0] - 2026-12-15
+
+- New README Example output worked example for the disabled state: the same pricing card with a second HTML source where the CTA carries the `disabled` attribute. Section 4 fills the Disabled row; section 6 writes the label pair with its ratio (2.05:1) and `exempt - inactive component (SC 1.4.3 Incidental, SC 1.4.11)` instead of a fail, while the helper line beside the button is checked as ordinary text (4.83:1, passes). Open question #4 closes. Example form of the section 6 disabled-control rule in SKILL.md.
+
 ## [1.18.0] - 2026-12-10
 
 - New FAQ answer on whether the skill needs your design tokens: with a token set, values are matched within a small tolerance and unmatched ones become `NEW-TOKEN` in the system's naming; without one, every row is `NEW-TOKEN (proposed)` and the spec says none of it is confirmed. One row per role either way. Matches Step 3 and the no-token-set edge case in SKILL.md.
