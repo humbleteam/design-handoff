@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.20.0] - 2026-12-20
+
+- New SKILL.md edge case for designer annotations drawn over the mockup (redlines, spec callouts, pins, sticky notes): their own colors, type and strokes stay out of the token map and inventory, like browser chrome, but what they say is source. A redline value is written as stated (`24px (annotated)`) rather than estimated, and a behavior note is section 5 evidence. A redline that disagrees with the measured render is a conflict with both values named. An annotation covers only what it names: one button's hover callout is that button's row, and a note with no breakpoint is an open question for the breakpoint it does not name.
+
 ## [1.19.0] - 2026-12-15
 
 - New README Example output worked example for the disabled state: the same pricing card with a second HTML source where the CTA carries the `disabled` attribute. Section 4 fills the Disabled row; section 6 writes the label pair with its ratio (2.05:1) and `exempt - inactive component (SC 1.4.3 Incidental, SC 1.4.11)` instead of a fail, while the helper line beside the button is checked as ordinary text (4.83:1, passes). Open question #4 closes. Example form of the section 6 disabled-control rule in SKILL.md.
