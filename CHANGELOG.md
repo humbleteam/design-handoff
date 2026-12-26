@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.21.0] - 2026-12-26
+
+- New FAQ answer on redlines and notes drawn over the mockup: they stay out of the token map and inventory, and layout is measured around them, but what they say is source. A redline is written as stated (`24px (annotated)`), a behavior note is section 5 evidence, a redline that disagrees with the measured render is a conflict with both values named, and a note covers only what it names: one button's hover row, and an open question for a breakpoint it does not mention. README form of the 1.20.0 edge case in SKILL.md.
+
 ## [1.20.0] - 2026-12-20
 
 - New SKILL.md edge case for designer annotations drawn over the mockup (redlines, spec callouts, pins, sticky notes): their own colors, type and strokes stay out of the token map and inventory, like browser chrome, but what they say is source. A redline value is written as stated (`24px (annotated)`) rather than estimated, and a behavior note is section 5 evidence. A redline that disagrees with the measured render is a conflict with both values named. An annotation covers only what it names: one button's hover callout is that button's row, and a note with no breakpoint is an open question for the breakpoint it does not name.
