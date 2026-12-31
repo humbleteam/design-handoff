@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.22.0] - 2026-12-31
+
+- New note in `references/handoff-template.md` for designer annotations over the mockup: no token row or inventory subsection for their own styling, layout measured around them, but what they say fills the template. A redline value is written as stated with `(annotated)`, a behavior note fills section 5, a redline that disagrees with the pixels is a conflict with both values named, a note fills only the row it names (an open question stays for a breakpoint it does not name), and the annotations are listed on the **Source:** line. Template form of the 1.20.0 edge case.
+
 ## [1.21.0] - 2026-12-26
 
 - New FAQ answer on redlines and notes drawn over the mockup: they stay out of the token map and inventory, and layout is measured around them, but what they say is source. A redline is written as stated (`24px (annotated)`), a behavior note is section 5 evidence, a redline that disagrees with the measured render is a conflict with both values named, and a note covers only what it names: one button's hover row, and an open question for a breakpoint it does not mention. README form of the 1.20.0 edge case in SKILL.md.
